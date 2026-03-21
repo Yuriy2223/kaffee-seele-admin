@@ -1,4 +1,3 @@
 {
-  "outputDirectory": ".next",
   "buildCommand": "next build"
 }
